@@ -21,7 +21,7 @@ A lightweight REST API built with FastAPI and Uvicorn.
 
 3. **Install dependencies:**
    ```bash
-   pip install -r requirements.txt
+   pip install fastapi uvicorn sqlalchemy pydantic
    ```
 
 ## Running the Server
