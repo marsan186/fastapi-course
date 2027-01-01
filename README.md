@@ -28,15 +28,11 @@ A lightweight REST API built with FastAPI and Uvicorn.
 
 * **Development (with auto-reload):**
   ```bash
-  fastapi dev main.py
-  # Or directly with Uvicorn:
   uvicorn main:app --reload
   ```
 
 * **Production:**
   ```bash
-  fastapi run main.py
-  # Or directly with Uvicorn:
   uvicorn main:app --host 0.0.0.0 --port 8000
   ```
 
