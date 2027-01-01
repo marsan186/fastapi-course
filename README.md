@@ -6,8 +6,8 @@ A lightweight REST API built with FastAPI and Uvicorn.
 
 1. **Clone the repository:**
    ```bash
-   git clone <your-repo-url>
-   cd <your-repo-folder>
+   git clone https://github.com/marsan186/fastapi-course.git
+   cd fastapi-course
    ```
 
 2. **Create and activate a virtual environment:**
