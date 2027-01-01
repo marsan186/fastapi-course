@@ -43,5 +43,5 @@ A lightweight REST API built with FastAPI and Uvicorn.
 ## API Documentation
 
 Once the server is running, access the interactive docs at:
-* **Swagger UI:** `http://127.0.0`
-* **ReDoc:** `http://127.0.0`
+* **Swagger UI:** `http://127.0.0.1:8000/docs`
+* **ReDoc:** `http://127.0.0.1:8000/docs`
